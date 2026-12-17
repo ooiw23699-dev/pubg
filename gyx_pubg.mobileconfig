@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>PayloadContent</key>
+    <array>
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.security.root</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>PayloadIdentifier</key>
+            <string>com.gyx.pubg.cert</string>
+            <key>PayloadUUID</key>
+            <string>11111111-1111-1111-1111-111111111111</string>
+            <key>PayloadDisplayName</key>
+            <string>Gyx PUBG Root CA</string>
+            <key>PayloadDescription</key>
+            <string>Gyx PUBG Hack Certificate</string>
+            <key>PayloadCertificateFileName</key>
+            <string>gyx_pubg.cer</string>
+            <key>PayloadContent</key>
+            <data></data>
+        </dict>
+    </array>
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+    <key>PayloadIdentifier</key>
+    <string>com.gyx.pubg.hack</string>
+    <key>PayloadUUID</key>
+    <string>22222222-2222-2222-2222-222222222222</string>
+    <key>PayloadDisplayName</key>
+    <string>Gyx PUBG Hack</string>
+    <key>PayloadDescription</key>
+    <string>PUBG Mobile Hack Profile - Gyx</string>
+    <key>PayloadOrganization</key>
+    <string>Gyx</string>
+    <key>PayloadRemovalDisallowed</key>
+    <false/>
+    <key>PayloadScope</key>
+    <string>User</string>
+</dict>
+</plist>
